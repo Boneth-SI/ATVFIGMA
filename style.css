@@ -1,0 +1,82 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+
+header {
+  background: #8e24aa;
+  padding: 15px;
+}
+
+nav a {
+  color: #fff;
+  font-weight: bold;
+  margin: 0 15px;
+  text-decoration: none;
+}
+
+nav a.active {
+  border-bottom: 3px solid #fff;
+}
+
+main {
+  padding: 20px;
+}
+
+.produtos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.produto {
+  background: #111;
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+.produto img {
+  max-width: 100%;
+  height: auto;
+}
+
+.preco {
+  color: #00ff00;
+  font-weight: bold;
+}
+
+.btn {
+  display: inline-block;
+  background: #8e24aa;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.sobre img,
+.contato img {
+  max-width: 300px;
+  margin: 20px auto;
+  display: block;
+}
+
+.contatos {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+footer {
+  background: #8e24aa;
+  padding: 15px;
+  margin-top: 20px;
+  font-weight: bold;
+}
